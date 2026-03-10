@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoLink Education Center | Your Education Gateway</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="#home">
+                        <img src="images\logo.png" alt="NeoLink Logo">
+                    </a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#partners">Universities</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="#" onclick="openModal(event)" class="btn-cta">Apply Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>NeoLink Education</h1>
+            <p>Empowering Myanmar students with quality education services in Thailand & Malaysia. Join 90+ students who
+                have started their journey with us.</p>
+            <a href="#" onclick="openModal(event)" class="btn-cta" style="font-size: 1.1rem;">Start Your Journey</a>
+        </div>
+    </section>
+
+    <section class="values">
+        <div class="container">
+            <div class="values-grid">
+                <div class="value-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Integrity</h3>
+                    <p>Committed to transparency and honesty.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>Student-Centric</h3>
+                    <p>Your success is at the heart of what we do.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Innovation</h3>
+                    <p>Embracing new ideas for better outcomes.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-globe"></i>
+                    <h3>Collaboration</h3>
+                    <p>Building strong global partnerships.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 style="color: var(--primary-blue); margin-bottom: 20px;">About NeoLink Innovation</h2>
+                    <p>NeoLink Innovation Company Limited (NeoLink Edu) is a fully registered education consultancy
+                        dedicated to helping students realize their academic dreams. Established in 2024, we provide a
+                        "One-Stop Service" for students aiming to study abroad.</p>
+
+                    <div class="legal-box">
+                        <h4><i class="fas fa-certificate"></i> Legal Registration</h4>
+                        <p><strong>Company Name:</strong> NeoLink Innovation Company Limited</p>
+                        <p><strong>Registration No:</strong> 141607847</p>
+                        <p><strong>Reg. Date:</strong> 30 August 2024</p>
+                        <p><strong>Authority:</strong> Directorate of Investment and Company Administration (DICA)</p>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images\reg.png" alt="Company Certificate"
+                        style="max-width: 100%; box-shadow: 0 10px 20px rgba(0,0,0,0.1); border-radius: 10px;">
+                </div>
+            </div>
+
+            <div class="team">
+                <h3 style="font-size: 2rem; margin-bottom: 10px;">Meet Our Leadership</h3>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <img src="images/victor.png" alt="Victor">
+                        <h4>Victor</h4>
+                        <p style="color: var(--primary-orange);">Executive Director</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="images/zinmar.png" alt="Zin Mar">
+                        <h4>Zin Mar</h4>
+                        <p style="color: var(--primary-orange);">HR Director</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="images/aungphonekhant.png" alt="Aung Phone Khant">
+                        <h4>Aung Phone Khant</h4>
+                        <p style="color: var(--primary-orange);">Project Director</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="images/zu.png" alt="Zu">
+                        <h4>Zu</h4>
+                        <p style="color: var(--primary-orange);">Information Director</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <p style="max-width: 600px; margin: 10px auto;">Comprehensive support from your first consultation to your
+                graduation.</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-comments fa-2x" style="color: var(--primary-blue); margin-bottom: 15px;"></i>
+                    <h4>Educational Counseling</h4>
+                    <p>Personalized guidance to choose the right path.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-university fa-2x" style="color: var(--primary-blue); margin-bottom: 15px;"></i>
+                    <h4>University Admission</h4>
+                    <p>Assistance with applications and paperwork.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-award fa-2x" style="color: var(--primary-blue); margin-bottom: 15px;"></i>
+                    <h4>Scholarship Guidance</h4>
+                    <p>Help finding and applying for financial aid.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-passport fa-2x" style="color: var(--primary-blue); margin-bottom: 15px;"></i>
+                    <h4>Visa Support</h4>
+                    <p>Complete support for student visa applications.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-plane-departure fa-2x"
+                        style="color: var(--primary-blue); margin-bottom: 15px;"></i>
+                    <h4>Pre-Departure</h4>
+                    <p>Preparation for your journey abroad.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-home fa-2x" style="color: var(--primary-blue); margin-bottom: 15px;"></i>
+                    <h4>After Arrival Service</h4>
+                    <p>Support settling in and community building.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="partners" class="partners">
+        <div class="container">
+            <h2>Our Partner Universities</h2>
+            <div class="partners-container">
+                <div class="country-column">
+                    <h3><img src="https://flagcdn.com/24x18/th.png" alt="Thailand"> Thailand</h3>
+                    <ul class="uni-list">
+                        <li><a href="https://www.facebook.com/share/p/1A7rGsgXoN/?mibextid=wwXIfr" target="_blank">Kasem
+                                Bundit University</a></li>
+                        <li><a href="https://www.facebook.com/share/p/15Gf7EbDVzL/?mibextid=wwXIfr"
+                                target="_blank">Krirk University</a></li>
+                        <li><a href="https://www.facebook.com/share/p/1BEhBQQKMc/?mibextid=wwXIfr"
+                                target="_blank">Raffles International College</a></li>
+                        <li><a href="https://www.facebook.com/share/p/1Cwe8ZXDXV/?mibextid=wwXIfr"
+                                target="_blank">Rangsit University</a></li>
+                        <li>Assumption University</li>
+                        <li><a href="https://www.facebook.com/share/p/17KZQ9hWPH/?mibextid=wwXIfr"
+                                target="_blank">Bangkok University</a></li>
+                        <li><a href="https://www.facebook.com/share/p/1QvwfChUCd/?mibextid=wwXIfr" target="_blank">UTCC
+                                (University of the Thai Chamber of Commerce)</a></li>
+                        <li><a href="https://www.facebook.com/share/v/16SAMWsefB/?mibextid=wwXIfr"
+                                target="_blank">Harbour.space @ UTCC</a></li>
+                        <li><a href="https://www.facebook.com/share/p/1Svazrwd9s/?mibextid=wwXIfr"
+                                target="_blank">Stamford International University</a></li>
+                        <li><a href="https://www.facebook.com/share/p/1BHYiEoKsE/?mibextid=wwXIfr"
+                                target="_blank">Global Academy @ Siam University</a></li>
+                        <li><a href="https://www.facebook.com/share/p/1APJTB9xvx/?mibextid=wwXIfr"
+                                target="_blank">Southeast Bangkok University</a></li>
+                        <li><a href="https://www.facebook.com/share/p/177JCLGkQP/?mibextid=wwXIfr"
+                                target="_blank">Dhurakij Pundit University</a></li>
+                        <li><a href="https://www.facebook.com/share/p/17AMofrLgz/?mibextid=wwXIfr"
+                                target="_blank">Panyapiwat Institute of Management</a></li>
+                        <li>Rising Language School</li>
+                    </ul>
+                </div>
+
+                <div class="country-column">
+                    <h3><img src="https://flagcdn.com/24x18/my.png" alt="Malaysia"> Malaysia</h3>
+                    <ul class="uni-list">
+                        <li>INTI University</li>
+                        <li><a href="https://www.facebook.com/share/p/1GzHJJaCSu/?mibextid=wwXIfr" target="_blank">Asia
+                                Pacific University (APU)</a></li>
+                        <li>Taylor's University</li>
+                        <li>Sunway University</li>
+                        <li><a href="https://www.facebook.com/share/r/17GESE3QfD/?mibextid=wwXIfr" target="_blank">UCSI
+                                University</a></li>
+                        <li>MSU University</li>
+                        <li><a href="https://www.facebook.com/share/p/1KupcjP2PN/?mibextid=wwXIfr"
+                                target="_blank">Lincoln University</a></li>
+                        <li><a href="https://www.facebook.com/share/1Gf2tLCHYc/?mibextid=wwXIfr" target="_blank">City
+                                University</a></li>
+                        <li><a href="https://www.facebook.com/share/p/1GZ3u44ogh/?mibextid=wwXIfr" target="_blank">ALFA
+                                University</a></li>
+                        <li>Multimedia University (MMU)</li>
+                        <li>Netherlands Maritime University College</li>
+                        <li>Universiti Teknikal Malaysia Melaka (UTeM)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <footer>
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h4>NeoLink Edu</h4>
+                        <p>We empower students to make informed decisions and succeed abroad through our network of top
+                            universities across Asia.</p>
+                        <br>
+                        <p><strong>Established:</strong> 10.8.2024</p>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Contact Us</h4>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt"></i> Yangon Myanmar</li>
+                            <li><i class="fas fa-phone"></i> +959 899736918 (Myanmar)</li>
+                            <li><i class="fas fa-phone"></i> +66 826077540 (Thailand/WhatsApp)</li>
+                            <li><i class="fas fa-envelope"></i> neolink.mm@gmail.com</li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <p>Follow us for scholarship updates and news.</p>
+                        <div style="margin-top: 15px; font-size: 1.5rem;">
+                            <a href="https://www.facebook.com/p/NeoLink-Education-Center-61562262342923/"
+                                style="margin-right: 15px; color: #1877F2;" target="_blank"><i
+                                    class="fab fa-facebook"></i></a>
+                            <a target="_blank" href="https://wa.me/+66826077540"
+                                style="margin-right: 15px; color: #25D366;"><i class="fab fa-whatsapp"></i></a>
+                            <a target="_blank" href="https://t.me/victorgarber9"
+                                style="margin-right: 15px; color: #0088cc;"><i class="fab fa-telegram"></i></a>
+                            <a target="_blank" href="viber://chat?number=+959899736918" style="color: #7360f2;"><i
+                                    class="fab fa-viber"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <div
+                        style="display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 5px;">
+                        <span style="font-size: 0.85rem; color: #888;">Designed and Developed by</span>
+                        <img src="images/aquila.png" alt="Aquila Logo" style="height: 30px; width: auto; opacity: 0.9;">
+                        <span
+                            style="font-size: 0.9rem; color: #FFD700; font-weight: bold; letter-spacing: 0.5px;">Aquila</span>
+                    </div>
+                    <p>&copy; 2024 NeoLink Innovation Company Limited. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+    <!-- Apply Modal -->
+    <div id="applyModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h2>Apply Now</h2>
+            <p>Choose your preferred platform to contact us:</p>
+            <div class="social-buttons">
+                <a href="https://www.facebook.com/p/NeoLink-Education-Center-61562262342923/"
+                    class="social-btn facebook" target="_blank">
+                    <i class="fab fa-facebook"></i> Facebook
+                </a>
+                <a href="viber://chat?number=+959899736918" class="social-btn viber" target="_blank">
+                    <i class="fab fa-viber"></i> Viber
+                </a>
+                <a href="https://t.me/victorgarber9" class="social-btn telegram" target="_blank">
+                    <i class="fab fa-telegram"></i> Telegram
+                </a>
+                <a href="https://wa.me/+66826077540" class="social-btn whatsapp" target="_blank">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
